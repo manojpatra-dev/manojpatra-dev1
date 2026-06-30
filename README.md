@@ -1,10 +1,10 @@
 # 💫 Hi 😊, I'm Manoj Patra
 
 
-Python Fullstack Engineer(FRESHER)
+Aspiring Python Full Stack Developer or Python Full Stack Developer | Fresher.
 
 
- from India
+📍 India
 
 Email Me 👉🏻✉️
 
